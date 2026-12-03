@@ -1,7 +1,5 @@
 //שאמס אלזידנה -214840316
 //ספיר שיפרין -325676112
-// Student 1: Name, ID
-// Student 2: Name, ID
 
 package stocks;
 
